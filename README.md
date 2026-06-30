@@ -1,4 +1,4 @@
-# masala-skill
+# Masala Skill
 
 > *Every subject has a hidden layer of astonishment. Masala Skill finds it.*
 
@@ -163,7 +163,7 @@ Where nuwa-skill distills *how a person thinks*, masala-skill distills *what a s
 ## Author
 
 Built by **Yasir** — Jr. UI/UX Designer & Frontend Developer  
-Fiverr: [@BizMaxDesign](https://www.fiverr.com/bizMaxDesign)
+Dribbble: [@yasirabedrabbu](https://dribbble.com/yasirabedrabbu)
 
 ---
 
